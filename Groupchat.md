@@ -20,13 +20,13 @@ DELETE /chat
 
 {  groupID : "456" }
 
-### Join group
+### join group
 
 POST /chat/join
 
 { userId: "123", groupId "456" }
 
-### Leave group
+### leave group
 
 POST /chat/leave
 
