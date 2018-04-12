@@ -1,6 +1,6 @@
 ### get gruop info
 
-GET /chat?groupid=[groupID]
+GET /chat?groupId=[groupID]
 
 ### create group chat
 
