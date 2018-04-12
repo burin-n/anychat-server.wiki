@@ -12,7 +12,7 @@ POST /chat
 
 PUT /chat
 
-{ id : "123", body : {name:"John"} }
+{ groupId : "123", body : {name:"John"} }
 
 ### delete group chat
 
