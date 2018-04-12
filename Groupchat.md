@@ -4,7 +4,7 @@ GET /chat?id=[groupID]
 
 ### create group chat
 
-POST /chat 
+POST /chat
 
 { name: "testgroup" }
 
@@ -18,4 +18,16 @@ PUT /chat
 
 DELETE /chat
 
-{  userId: "123", groupID : "456" }
+{  groupID : "456" }
+
+### Join group
+
+POST /chat/join
+
+{ userId: "123", groupId "456" }
+
+### Leave group
+
+POST /chat/leave
+
+{ userId : "123", groupId : "456" }  
