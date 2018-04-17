@@ -12,6 +12,9 @@ provide {
 	username, password
 }
 
+user get all existing chat
+get /chat/all?id=[user_id]
+
 user create chat
 post /chat
 provide { name }
